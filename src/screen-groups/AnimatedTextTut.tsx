@@ -1,17 +1,8 @@
 import React from "react";
 import { StyleSheet, View } from "react-native";
-import AnimatedTextComponent from "../components/AnimatedTextComponent";
 
 const AnimatedTextTut = () => {
-  return (
-    <View style={styles.container}>
-      <AnimatedTextComponent
-        textStyle={styles.textStyle}
-        containerStyle={styles.containerStyle}
-        content="For the things we have to learn before we can do them, we learn by doing them. REACT NATIVE ❤️"
-      />
-    </View>
-  );
+  return <View style={styles.container}></View>;
 };
 
 export default AnimatedTextTut;

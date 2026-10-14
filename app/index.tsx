@@ -1,3 +1,3 @@
-import AnimatedTextTut from "@/src/screen-groups/AnimatedTextTut";
+import BouncySquareRevise from "@/src/screen-groups/Practice/BouncySquareRevise";
 
-export default AnimatedTextTut;
+export default BouncySquareRevise;
