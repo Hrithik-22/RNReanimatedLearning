@@ -1,6 +1,10 @@
 import React from "react";
 import { StyleSheet, View } from "react-native";
-import { Gesture, GestureDetector } from "react-native-gesture-handler";
+import {
+  Gesture,
+  GestureDetector,
+  GestureHandlerRootView,
+} from "react-native-gesture-handler";
 import Animated, {
   useAnimatedStyle,
   useDerivedValue,
@@ -53,13 +57,15 @@ const PanGesture = () => {
     };
   });
   return (
-    <View style={styles.container}>
-      <GestureDetector gesture={panGesture}>
-        <Animated.View style={[styles.box, rAnimatedStyle]} />
-      </GestureDetector>
+    <GestureHandlerRootView>
+      <View style={styles.container}>
+        <GestureDetector gesture={panGesture}>
+          <Animated.View style={[styles.box, rAnimatedStyle]} />
+        </GestureDetector>
 
-      <View style={styles.bgBlack} />
-    </View>
+        <View style={styles.bgBlack} />
+      </View>
+    </GestureHandlerRootView>
   );
 };
 
