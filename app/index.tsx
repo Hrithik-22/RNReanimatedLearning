@@ -1,3 +1,3 @@
-import StartBouncySquare from "@/src/screen-groups/NewBegin/StartBouncySquare";
+import StartBasicPanGesture from "@/src/screen-groups/NewBegin/StartBasicPanGesture";
 
-export default StartBouncySquare;
+export default StartBasicPanGesture;
