@@ -1,3 +1,3 @@
-import BasicPanGestureRevise from "@/src/screen-groups/Practice/ BasicPanGestureRevise";
+import StartBouncySquare from "@/src/screen-groups/NewBegin/StartBouncySquare";
 
-export default BasicPanGestureRevise;
+export default StartBouncySquare;
