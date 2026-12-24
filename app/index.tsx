@@ -1,3 +1,3 @@
-import StartBasicPanGesture from "@/src/screen-groups/NewBegin/StartBasicPanGesture";
+import StartSpatialGesture from "@/src/screen-groups/NewBegin/StartSpatialGesture";
 
-export default StartBasicPanGesture;
+export default StartSpatialGesture;
